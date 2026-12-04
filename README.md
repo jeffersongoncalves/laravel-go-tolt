@@ -2,6 +2,10 @@
 
 # Laravel Go Tolt
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-tolt?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-tolt/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-tolt/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-tolt/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-tolt?style=flat-square)](LICENSE.md)
+
 [Tolt](https://tolt.com) affiliate API client for [Laravel for Go](https://laravel.com/go). It covers:
 
 - programs
